@@ -4,6 +4,8 @@
 
 Use the hosted app at https://surajbakawat-ra.github.io/plainbill/ or download this repository for offline use. The hosted app is static; invoice information stays in the visitor's browser.
 
+The optional Freelancer Kit buy button appears after a seller has connected a payout provider. To turn it on, add the public product checkout URL to `checkout.json` in the project repository and commit the change. Keep all card, buyer, and payout details inside the checkout provider.
+
 ## Use it
 
 Open `index.html` in a current browser. No installation, login, server, or internet connection is needed after download. Fill in the invoice, then choose **Print / save PDF**. In the print dialog, select **Save as PDF**. Use **Saved invoices** to keep named invoices in this browser, or **Duplicate** to make the next invoice from the current one. On the hosted site, the app also caches itself for offline use after the first visit.
