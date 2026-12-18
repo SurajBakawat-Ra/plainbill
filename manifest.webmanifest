@@ -1,0 +1,10 @@
+{
+  "name": "PlainBill — Private Invoice Maker",
+  "short_name": "PlainBill",
+  "description": "Private, offline invoice maker for independent workers.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f5f4ef",
+  "theme_color": "#f5f4ef"
+}
